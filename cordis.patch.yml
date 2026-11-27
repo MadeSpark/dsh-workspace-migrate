@@ -1,0 +1,4 @@
+# 工作区菜单：迁移文件夹，或只改 DSH 登记的目录。
+- insert:
+    - id: dsh-workspace-migrate
+      name: '@local/dsh-workspace-migrate'

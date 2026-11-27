@@ -1,0 +1,49 @@
+{
+  "name": "@local/dsh-workspace-migrate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "在工作区菜单里迁移文件夹，或只把 DSH 登记的目录改到另一个文件夹，不动文件本身。",
+  "license": "MIT",
+  "author": "MadeSpark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MadeSpark/dsh-workspace-migrate.git"
+  },
+  "homepage": "https://github.com/MadeSpark/dsh-workspace-migrate#readme",
+  "bugs": "https://github.com/MadeSpark/dsh-workspace-migrate/issues",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "meta": {
+    "title": "工作区迁移",
+    "description": "在工作区菜单里迁移文件夹，或只把 DSH 登记的目录改到另一个文件夹，不动文件本身。"
+  }
+}
